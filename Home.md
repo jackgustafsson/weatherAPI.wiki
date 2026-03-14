@@ -2,6 +2,12 @@
 WeatherAPI är en väderhemsida med sök funktion
 
 ## Gjord med sammarbete med
+| Namn  | Roll |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Erica  | Javascript/Skiss, Grafiskprofil, Mockup  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 ## Skiss, Grafiskprofil och Mockup
 <img width="1122" height="551" alt="HOME-SKISS" src="https://github.com/user-attachments/assets/eae9df3f-ee48-466c-8ba8-79ab54879996" />
