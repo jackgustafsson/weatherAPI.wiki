@@ -27,4 +27,4 @@ WeatherAPI är en väderhemsida med sök funktion
 
 ## Byggt med:
 
-### Javascript
+### Javascript - Renderfunctions
