@@ -4,19 +4,19 @@ WeatherAPI är en väderhemsida med sök funktion
 ## Gjord med sammarbete med
 
 ## Skiss, Grafiskprofil och Mockup
-<img width="654" height="551" alt="HOME-SKISS" src="https://github.com/user-attachments/assets/eae9df3f-ee48-466c-8ba8-79ab54879996" />
-<img width="654" height="551" alt="API-PAGE-SKISS" src="https://github.com/user-attachments/assets/22ac3753-555d-4c36-9def-00c9e7968df1" />
-<img width="654" height="551" alt="ABOUT-US-SKISS" src="https://github.com/user-attachments/assets/d2abe05e-cc7a-4f18-8dfe-c655177a0d08" />
-<img width="654" height="551" alt="CONTACT-US-SKISS" src="https://github.com/user-attachments/assets/b957edad-1bb5-4546-a9e2-7e4e8b5d9efb" />
+<img width="1122" height="551" alt="HOME-SKISS" src="https://github.com/user-attachments/assets/eae9df3f-ee48-466c-8ba8-79ab54879996" />
+<img width="1122" height="551" alt="API-PAGE-SKISS" src="https://github.com/user-attachments/assets/22ac3753-555d-4c36-9def-00c9e7968df1" />
+<img width="1122" height="551" alt="ABOUT-US-SKISS" src="https://github.com/user-attachments/assets/d2abe05e-cc7a-4f18-8dfe-c655177a0d08" />
+<img width="1122" height="551" alt="CONTACT-US-SKISS" src="https://github.com/user-attachments/assets/b957edad-1bb5-4546-a9e2-7e4e8b5d9efb" />
 
 ***
-<img width="654" height="551" alt="GRAFISK-PROFIL" src="https://github.com/user-attachments/assets/d4bbc63f-28fb-4678-b5f8-4ad1103604ce" />
+<img width="1122" height="551" alt="GRAFISK-PROFIL" src="https://github.com/user-attachments/assets/d4bbc63f-28fb-4678-b5f8-4ad1103604ce" />
 
 ***
-<img width="654" height="551" alt="HOME-MOCKUP" src="https://github.com/user-attachments/assets/f0241213-ff67-4e88-9148-e9387795a894" />
-<img width="654" height="551" alt="API-MOCKUP" src="https://github.com/user-attachments/assets/65acfa35-3408-4f59-8c02-f7f03563b698" />
-<img width="654" height="552" alt="ABOUT-MOCKUP" src="https://github.com/user-attachments/assets/1965fbde-d91b-4e56-9c80-9e2112b4b461" />
-<img width="653" height="551" alt="CONTACT-MOCKUP" src="https://github.com/user-attachments/assets/5bf9a6f7-5c8a-48a5-928b-597a5bb6ff87" />
+<img width="1122" height="551" alt="HOME-MOCKUP" src="https://github.com/user-attachments/assets/f0241213-ff67-4e88-9148-e9387795a894" />
+<img width="1122" height="551" alt="API-MOCKUP" src="https://github.com/user-attachments/assets/65acfa35-3408-4f59-8c02-f7f03563b698" />
+<img width="1122" height="552" alt="ABOUT-MOCKUP" src="https://github.com/user-attachments/assets/1965fbde-d91b-4e56-9c80-9e2112b4b461" />
+<img width="1122" height="551" alt="CONTACT-MOCKUP" src="https://github.com/user-attachments/assets/5bf9a6f7-5c8a-48a5-928b-597a5bb6ff87" />
 
 
 ## Byggt med:
