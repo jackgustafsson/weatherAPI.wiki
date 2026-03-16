@@ -7,7 +7,7 @@ WeatherAPI är en väderhemsida med sök funktion
 | Jack  | Content Cell  |
 | Erica  | Javascript/Skiss, Grafiskprofil, Mockup  |
 | Bianca| Content Cell  |
-| Loke  | Content Cell  |
+| Loke  | Html  |
 
 ## Skiss, Grafiskprofil och Mockup
 https://www.figma.com/site/DrrRfJLF7PdUzGgJeqg8c8/Grafisk-Design-och-Mockup?node-id=0-1&t=UhsvmiD4IHNfPNv2-1
