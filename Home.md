@@ -6,7 +6,7 @@ WeatherAPI är en väderhemsida med sök funktion
 | ------------- | ------------- |
 | Jack  | Content Cell  |
 | Erica  | Javascript/Skiss, Grafiskprofil, Mockup  |
-| Bianca| Content Cell  |
+| Bianca| CSS  |
 | Loke  | Html  |
 
 ## Skiss, Grafiskprofil och Mockup
