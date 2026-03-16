@@ -1,5 +1,5 @@
 # Introduktion
-WeatherAPI är en väderhemsida med sök funktion
+WeatherAPI är en responsiv väderhemsida med sök funktion. Den hämtar data från ett API och kan visa väder just nu eller en prognos över 5 dagar. 
 
 ## Gjord med sammarbete med
 | Namn  | Roll |
