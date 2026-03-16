@@ -4,7 +4,7 @@ WeatherAPI är en responsiv väderhemsida med sök funktion. Den hämtar data fr
 ## Gjord med sammarbete med
 | Namn  | Roll |
 | ------------- | ------------- |
-| Jack  | Content Cell  |
+| Jack  | Teamleader, Javascript Dark/Light-mode & Hamburgarmeny  |
 | Erica  | Javascript renderfunctions/Skiss, Grafiskprofil, Mockup  |
 | Bianca| CSS  |
 | Loke  | Html  |
@@ -39,6 +39,10 @@ https://www.figma.com/site/DrrRfJLF7PdUzGgJeqg8c8/Grafisk-Design-och-Mockup?node
 
 
 ### Javascript - Renderfunctions
+
+### Javascript - Hamburgarmeny & Dark/Light-mode (Jacks del)
+Jag ansvarade för att implementera dark/light-mode funktionalitet på webbplatsen. Detta inkluderade att skapa en växlingsknapp som låter användare byta mellan olika teman samt att säkerställa att temat tillämpas korrekt i hela gränssnittet. Jag utvecklade också en hamburgermeny som kan expandera och kollapsa navigationslänkar för bättre användbarhet på mindre skärmar. Allt detta byggdes med hjälp av html, css och javascript-kod, vilka är essentiella för att utveckla sådana funktionaliteter. 
+
 ### Lokes del
 Jag jobbade med all html och har bland annat gjort search-baren för API sidan. 
 Jag la även till texten och länkarna i footern, som går till deras respektive hemsida för vi har ju inga riktiga konton på dem för detta.
