@@ -28,6 +28,10 @@ https://www.figma.com/site/DrrRfJLF7PdUzGgJeqg8c8/Grafisk-Design-och-Mockup?node
 
 
 ## Byggt med:
+[WeatherAPI- Current weather](https://openweathermap.org/api/one-call-3?collection=one_call_api_3.0)
+[WeatherAPI- Forecast 4 days](https://openweathermap.org/forecast5?collection=current_forecast)
+[text](https://openweathermap.org/api/geocoding-api?collection=other)
+### APIer
 
 ### Javascript - Renderfunctions
 ### Lokes del
