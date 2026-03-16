@@ -41,7 +41,7 @@ https://www.figma.com/site/DrrRfJLF7PdUzGgJeqg8c8/Grafisk-Design-och-Mockup?node
 ### Javascript - Renderfunctions
 
 ### Javascript - Hamburgarmeny & Dark/Light-mode (Jacks del)
-Jag ansvarade för att implementera dark/light-mode funktionalitet på webbplatsen. Detta inkluderade att skapa en växlingsknapp som låter användare byta mellan olika teman samt att säkerställa att temat tillämpas korrekt i hela gränssnittet. Jag utvecklade också en hamburgermeny som kan expandera och kollapsa navigationslänkar för bättre användbarhet på mindre skärmar. Allt detta byggdes med hjälp av html, css och javascript-kod, vilka är essentiella för att utveckla sådana funktionaliteter. 
+Jag ansvarade för att implementera dark/light-mode funktionalitet på webbplatsen. Detta inkluderade att skapa en växlingsknapp som låter användare byta mellan olika teman samt att säkerställa att temat tillämpas korrekt i hela gränssnittet. I det här fallet blev det ljust och mörkt tema, då användare med försämrad syn eller ljuskänslighet ska ha möjlighet att ändra till ett mer bekvämt tema på hemsidan. Jag utvecklade också en hamburgermeny som kan expandera och kollapsa navigationslänkar för bättre användbarhet på mindre skärmar. Allt detta byggdes med hjälp av html, css och javascript-kod, vilka är essentiella för att utveckla sådana funktionaliteter. 
 
 ### Lokes del
 Jag jobbade med all html och har bland annat gjort search-baren för API sidan. 
