@@ -10,6 +10,8 @@ WeatherAPI är en väderhemsida med sök funktion
 | Loke  | Content Cell  |
 
 ## Skiss, Grafiskprofil och Mockup
+https://www.figma.com/site/DrrRfJLF7PdUzGgJeqg8c8/Grafisk-Design-och-Mockup?node-id=0-1&t=UhsvmiD4IHNfPNv2-1
+
 <img width="1122" height="551" alt="HOME-SKISS" src="https://github.com/user-attachments/assets/eae9df3f-ee48-466c-8ba8-79ab54879996" />
 <img width="1122" height="551" alt="API-PAGE-SKISS" src="https://github.com/user-attachments/assets/22ac3753-555d-4c36-9def-00c9e7968df1" />
 <img width="1122" height="551" alt="ABOUT-US-SKISS" src="https://github.com/user-attachments/assets/d2abe05e-cc7a-4f18-8dfe-c655177a0d08" />
