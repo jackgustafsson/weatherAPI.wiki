@@ -49,5 +49,5 @@ Jag jobbade med all html och har bland annat gjort search-baren för API sidan.
 Jag la även till texten och länkarna i footern, som går till deras respektive hemsida för vi har ju inga riktiga konton på dem för detta.
 Jag använde mig av font awesome för ikonerna, för dem är simpla och ser bra ut och la dem i footern, vilket är väldigt vanligt på många hemsidor.
 
-###En liten beskrivning på hur WeatherApp hemsidan är designad
+### En liten beskrivning på hur WeatherApp hemsidan är designad
 Hemsidan innehåller 4 sidor vilket är Home, Api, About, Contact. Dessa hemsidor har blivit designade med hjälp av CSS. I home sidan finns det en Animation på check weather knappen som tar en vidare till Api sidan. I Api sidan finns det en sökmotor som man kan andvända sig av för att se väder information i olika städer. Det finns även en knapp för att se väder prognos och aktuell information on vädret alltså den nyaste uppdateringen som kommit ut. I footern finns det en knapp på About och Api sidan som det står Top på, denna knappen kan man andvända för att scrolla upp på hemsidan. Efter att man scrollat ner.
