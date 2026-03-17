@@ -20,6 +20,11 @@ https://www.figma.com/site/DrrRfJLF7PdUzGgJeqg8c8/Grafisk-Design-och-Mockup?node
 ***
 <img width="1122" height="551" alt="GRAFISK-PROFIL" src="https://github.com/user-attachments/assets/d4bbc63f-28fb-4678-b5f8-4ad1103604ce" />
 
+**Dark mode färger**
+#232222 - general
+#5d5e5e - footer
+#104099 - nav
+
 ***
 <img width="1122" height="551" alt="HOME-MOCKUP" src="https://github.com/user-attachments/assets/f0241213-ff67-4e88-9148-e9387795a894" />
 <img width="1122" height="551" alt="API-MOCKUP" src="https://github.com/user-attachments/assets/65acfa35-3408-4f59-8c02-f7f03563b698" />
